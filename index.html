@@ -1,129 +1,126 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <title>Chauhan & Co. Solutions</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- Font Awesome -->
-  <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chauhan &amp; Co. Solutions | Digital Business Card</title>
+<meta name="description" content="Connect with Chauhan &amp; Co. Solutions for professional business and compliance-related services.">
+<link rel="canonical" href="https://chauhancosolutions.github.io/Profile/">
+<meta name="theme-color" content="#0b1230">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chauhan &amp; Co. Solutions">
+<meta property="og:title" content="Chauhan &amp; Co. Solutions | Digital Business Card">
+<meta property="og:description" content="Your Growth, Our Commitment. Call, WhatsApp, save the contact or enquire in one tap.">
+<meta property="og:url" content="https://chauhancosolutions.github.io/Profile/">
+<meta property="og:image" content="https://chauhancosolutions.github.io/Profile/images/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i></div>
 
-<div class="card-container">
+<div class="shell">
+  <main class="grid">
+    <div class="col">
+      <section class="glass hero" aria-label="Chauhan &amp; Co. Solutions">
+        <div class="top">
+          <div class="lang" role="group" aria-label="Language">
+            <button type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" data-lang="hi" lang="hi" aria-pressed="false">हिं</button>
+            <button type="button" data-lang="gu" lang="gu" aria-pressed="false">ગુજ</button>
+          </div>
+          <button type="button" id="themeBtn" class="round plain" aria-label="Switch theme"></button>
+        </div>
+        <img class="logo" src="images/logo-card.webp" width="120" height="120" alt="Chauhan &amp; Co. Solutions logo">
+        <h1>CHAUHAN &amp; CO. SOLUTIONS</h1>
+        <p class="mu tag" data-i="tagline">Your Growth, Our Commitment</p>
+      </section>
 
-  <!-- HEADER -->
-  <header class="header">
-    <div class="header-top">
-      <img src="images/logo.png" alt="Chauhan Co Solutions Logo" class="logo">
+      <section class="glass founder" aria-label="Founder">
+        <div class="frame"><img src="images/founder-card.webp" width="150" height="188" alt="Gaurav Chauhan, Founder"></div>
+        <h2>Gaurav Chauhan</h2>
+        <p class="mu" data-i="role">Founder</p>
+      </section>
 
-      <div class="brand-text">
-        <h1>Chauhan & Co. Solutions</h1>
-        <span>Professional Financial & Compliance Services</span>
-      </div>
+      <section class="actions" aria-label="Contact">
+        <a class="glass btn" id="tel"><span data-icon="call" data-size="22"></span><span data-i="call">Call</span></a>
+        <a class="glass btn wa" id="waBtn" target="_blank" rel="noopener noreferrer"><span data-icon="wa" data-size="22"></span><span data-i="whatsapp">WhatsApp</span></a>
+        <a class="glass btn" id="mailBtn"><span data-icon="mail" data-size="22"></span><span data-i="email">Email</span></a>
+        <button type="button" class="glass btn wide" id="saveBtn"><span data-icon="save" data-size="22"></span><span data-i="save">Save contact</span></button>
+      </section>
     </div>
 
-    <div class="founder-box">
-      <img src="images/founder.png" alt="Founder Photo" class="founder-photo">
-      <h2>Mr. Gaurav Chauhan</h2>
-      <p>Founder & Business Consultant</p>
+    <div class="col">
+      <section class="glass">
+        <h2 data-i="aboutTitle">About us</h2>
+        <p class="mu" data-i="about"></p>
+      </section>
+
+      <section aria-labelledby="svc-h">
+        <h2 id="svc-h" class="sec" data-i="servicesTitle">Our services</h2>
+        <ul class="svgrid" id="services"></ul>
+      </section>
+
+      <section class="cta">
+        <a class="glass btn" id="visitLink" target="_blank" rel="noopener noreferrer"><span data-icon="globe" data-size="22"></span><span data-i="visit">Visit website</span></a>
+        <a class="glass btn red" id="enquireLink" target="_blank" rel="noopener noreferrer"><span data-icon="mail" data-size="22"></span><span data-i="enquire">Enquire now</span></a>
+      </section>
+
+      <section class="glass">
+        <h2 data-i="officeTitle">Our office</h2>
+        <p class="addr"><span data-icon="pin" data-size="20"></span><span id="addr"></span></p>
+        <a class="btn line" id="dirBtn" target="_blank" rel="noopener noreferrer"><span data-icon="pin" data-size="20"></span><span data-i="directions">Get directions</span></a>
+      </section>
+
+      <section class="glass">
+        <h2 data-i="followTitle">Follow us</h2>
+        <ul class="social" id="social"></ul>
+      </section>
+
+      <section class="glass qrbox">
+        <h2 data-i="qrTitle">Scan to open this card</h2>
+        <p class="mu" data-i="qrText"></p>
+        <div class="qrframe" id="qr"></div>
+        <div class="seg" role="group" aria-label="QR style">
+          <button type="button" data-qr="logo" aria-pressed="true" data-i="qrLogo">With logo</button>
+          <button type="button" data-qr="plain" aria-pressed="false" data-i="qrPlain">Plain</button>
+        </div>
+        <div class="row">
+          <button type="button" class="btn line" id="qrDl"><span data-icon="download" data-size="20"></span><span data-i="qrDownload">Download QR</span></button>
+          <button type="button" class="btn line" id="qrSh"><span data-icon="share" data-size="20"></span><span data-i="qrShare">Share QR</span></button>
+        </div>
+      </section>
+
+      <section class="glass">
+        <h2 data-i="shareTitle">Share this card</h2>
+        <div class="row">
+          <button type="button" class="btn line" id="shareBtn"><span data-icon="share" data-size="20"></span><span data-i="share">Share</span></button>
+          <a class="btn line" id="shareWa" target="_blank" rel="noopener noreferrer"><span data-icon="wa" data-size="20"></span><span data-i="shareWa">WhatsApp</span></a>
+          <button type="button" class="btn line" id="copyBtn"><span data-icon="copy" data-size="20"></span><span data-i="copy">Copy link</span></button>
+        </div>
+      </section>
     </div>
-  </header>
+  </main>
 
-  <!-- ACTION BUTTONS -->
-  <section class="actions">
-    <a href="tel:+919427004202" class="btn">
-      <i class="fas fa-phone"></i> Call Now
-    </a>
-
-    <a href="https://wa.me/919427004202?text=Hello%2C%20I%20found%20Chauhan%20Co%20Solutions%20via%20your%20Digital%20Visiting%20Card."
-       target="_blank" class="btn whatsapp">
-      <i class="fab fa-whatsapp"></i> WhatsApp
-    </a>
-
-    <a href="mailto:chauhan.co.solutions@gmail.com" class="btn">
-      <i class="fas fa-envelope"></i> Email
-    </a>
-
-    <a href="https://chauhancosolutions.github.io/ChauhanCoSolutions/"
-       target="_blank" class="btn">
-      <i class="fas fa-globe"></i> Website
-    </a>
-  </section>
-
-  <!-- SERVICES -->
-  <section class="section">
-    <h3>Our Professional Services</h3>
-    <ul class="list">
-      <li>PAN Application</li>
-      <li>GST Registration & Returns</li>
-      <li>Accounting & Bookkeeping</li>
-      <li>GST Amendment / Cancellation</li>
-      <li>MSME (Udyam) Registration</li>
-    </ul>
-  </section>
-
-  <!-- TRUST -->
-  <section class="trust">
-    🛡️ 100% Compliance & Confidentiality Guaranteed
-  </section>
-
-  <!-- OFFICE -->
-  <section class="section">
-  <h3>Office Details</h3>
-
-  <div class="address-box">
-    <a href="https://www.google.com/maps/place/Chauhan+%26+Co.+Solutions/@21.2248842,72.8360429,17z/data=!3m1!4b1!4m6!3m5!1s0x3be04ffbcccb8717:0xc78d98b668e8952c!8m2!3d21.2248842!4d72.8360429!16s%2Fg%2F11yr10sbwf?entry=ttu&g_ep=EgoyMDI2MDEwNi4wIKXMDSoKLDEwMDc5MjA2N0gBUAM%3D"
-       target="_blank" class="map-icon">
-      <i class="fas fa-map-marker-alt"></i>
-    </a>
-
-    <p>
-      B-107, Killol Apartment, Near LACK Garden,<br>
-      Minaxi Wadi, Katargam, Surat – 395004
-    </p>
-  </div>
-
-  <p><strong>Timing:</strong> 10:00 AM – 07:00 PM (Sunday Closed)</p>
-</section>
-
-
-  <!-- DOCUMENTS -->
-  <section class="section">
-    <h3>📂 Documents & Downloads</h3>
-
-     <a class="doc" href="pdfs/pan-individual.pdf" target="_blank">📝 PAN – Individual</a>
-    <a class="doc" href="pdfs/pan-firm.pdf" target="_blank">📝 PAN – Firm</a>
-    <a class="doc" href="pdfs/gst-proprietor.pdf" target="_blank">💼 GST – Proprietor</a>
-    <a class="doc" href="pdfs/gst-firm.pdf" target="_blank">💼 GST – Firm</a>
-    <a class="doc" href="pdfs/gst-return.pdf" target="_blank">📊 GST Return</a>
-    <a class="doc" href="pdfs/accounting.pdf" target="_blank">📚 Accounting</a>
-    <a class="doc" href="pdfs/msme.pdf" target="_blank">🏢 MSME Registration</a>
-  </section>
-
-  <!-- LINKS -->
-  <section class="section">
-    <h3>🌐 Important Links</h3>
-
-    <a class="link" href="https://www.instagram.com/chauhanco_solutions" target="_blank">📸 Instagram</a>
-    <a class="link" href="https://www.facebook.com/profile.php?id=61584363341369" target="_blank">👍 Facebook</a>
-    <a class="link" href="https://www.linkedin.com/company/chauhan-co-solutions/" target="_blank">🔗 LinkedIn</a>
-    <a class="link" href="https://chat.whatsapp.com/BxoowREhomcJTTk6DGhRXh" target="_blank">💬 WhatsApp Community</a>
-    <a class="link" href="https://www.indiamart.com/chauhan-co-solutions/" target="_blank">🛒 IndiaMART</a>
-    <a class="link review" href="https://g.page/r/CSyV6Gi2mI3HEBI/review" target="_blank">⭐ Google Review</a>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    © Chauhan & Co. Solutions
+  <footer class="glass foot">
+    <img src="images/logo-card.webp" width="56" height="56" alt="" loading="lazy">
+    <div>
+      <p class="fname">CHAUHAN &amp; CO. SOLUTIONS</p>
+      <p class="mu" data-i="tagline">Your Growth, Our Commitment</p>
+      <p class="mu"><span data-i="quick">Quick contact</span>: <a id="foot-phone"></a> · <a id="foot-mail"></a> · <a id="foot-site"></a></p>
+      <p class="mu small">© <span id="year"></span> Chauhan &amp; Co. Solutions. <span data-i="rights">All rights reserved.</span></p>
+    </div>
   </footer>
-
 </div>
 
-<script src="script.js"></script>
+<a class="glass fab" id="fab" target="_blank" rel="noopener noreferrer" data-ia="fab" aria-label="Chat on WhatsApp"><span data-icon="wa" data-size="26"></span></a>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:16px;color:#fff">Please turn on JavaScript, or call <a href="tel:+919427004202" style="color:#fff">+91 94270 04202</a>.</p></noscript>
+<script src="app.js" defer></script>
 </body>
 </html>
-
