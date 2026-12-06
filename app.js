@@ -34,7 +34,7 @@
   /* ---------- 2. Text in three languages ---------- */
   var I18N = {
     en: {
-      tagline: "Your Growth, Our Commitment", role: "Founder",
+      tagline: "Your Complete GST & Accounting Partner", role: "Founder",
       themeToLight: "Switch to light mode", themeToDark: "Switch to dark mode",
       call: "Call", whatsapp: "WhatsApp", email: "Email", save: "Save contact",
       aboutTitle: "About us",
@@ -49,7 +49,7 @@
       shareText: "Chauhan & Co. Solutions digital visiting card"
     },
     hi: {
-      tagline: "आपकी तरक्की, हमारी प्रतिबद्धता", role: "संस्थापक",
+      tagline: "आपका संपूर्ण GST और अकाउंटिंग पार्टनर", role: "संस्थापक",
       themeToLight: "लाइट मोड पर जाएँ", themeToDark: "डार्क मोड पर जाएँ",
       call: "कॉल", whatsapp: "WhatsApp", email: "ईमेल", save: "संपर्क सेव करें",
       aboutTitle: "हमारे बारे में",
@@ -64,7 +64,7 @@
       shareText: "Chauhan & Co. Solutions का डिजिटल विज़िटिंग कार्ड"
     },
     gu: {
-      tagline: "તમારી પ્રગતિ, અમારી પ્રતિબદ્ધતા", role: "સ્થાપક",
+      tagline: "તમારા સંપૂર્ણ GST અને એકાઉન્ટિંગ ભાગીદાર", role: "સ્થાપક",
       themeToLight: "લાઇટ મોડ પર જાઓ", themeToDark: "ડાર્ક મોડ પર જાઓ",
       call: "કૉલ", whatsapp: "WhatsApp", email: "ઇમેઇલ", save: "સંપર્ક સેવ કરો",
       aboutTitle: "અમારા વિશે",
